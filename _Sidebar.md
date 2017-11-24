@@ -1,5 +1,5 @@
 # Organising
-[0.GIT](https://github.com/fpezzini/inga/wiki/0.GIT)
+[GIT](https://github.com/fpezzini/inga/wiki/0.GIT)
 
 [Installing softwares](https://github.com/fpezzini/inga/wiki/Installing-softwares)
 
