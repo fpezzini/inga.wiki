@@ -1,5 +1,8 @@
 # Organising
 [0.GIT](https://github.com/fpezzini/inga/wiki/0.GIT)
+
+[Installing softwares](https://github.com/fpezzini/inga/wiki/Installing-softwares)
+
 # Analysing
 [1.RAW data from Edinburgh Genomics](https://github.com/fpezzini/inga/wiki/1.RAW-data-from-Edinburgh-Genomics) 
 
