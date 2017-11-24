@@ -1,0 +1,1 @@
+<https://github.com/fpezzini/inga/wiki/1.RAW-data-from-Edinburgh-Genomics>
