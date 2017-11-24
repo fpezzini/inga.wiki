@@ -1,6 +1,5 @@
 # Organising
 [0.GIT](https://github.com/fpezzini/inga/wiki/0.GIT)
-
 # Analysing
 [1.RAW data from Edinburgh Genomics](https://github.com/fpezzini/inga/wiki/1.RAW-data-from-Edinburgh-Genomics)
 [2.FastQC](https://github.com/fpezzini/inga/wiki/2.FastQC)
@@ -13,7 +12,5 @@
 [9.trimAL](https://github.com/fpezzini/inga/wiki/9.trimAL)
 [10.AMAS](https://github.com/fpezzini/inga/wiki/10.AMAS)
 [11.RAxML](https://github.com/fpezzini/inga/wiki/11.RAxML)
-
-#Visualising
-
+# Visualising
 [12.DensiTree](https://github.com/fpezzini/inga/wiki/12.Densitree)
